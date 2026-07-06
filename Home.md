@@ -2,6 +2,8 @@
 
 Shared Serilog logging configurations, formatting templates, and log sink managers.
 
+* **Target Framework:** `net10.0`
+
 ---
 
 ## 🌐 DiGi Ecosystem
